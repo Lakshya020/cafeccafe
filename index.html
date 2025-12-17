@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Himalayan Brew Cafe | Bangalore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Poppins',sans-serif;background:#f6f4ef;color:#2c2c2c}
+    header{background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover no-repeat;height:100vh;position:relative}
+    header::after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.45)}
+    nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:20px 60px;color:#fff}
+    nav h1{font-family:'Playfair Display',serif;font-size:28px}
+    nav ul{list-style:none;display:flex;gap:30px}
+    nav ul li a{color:#fff;text-decoration:none;font-weight:400}
+    .hero{position:relative;z-index:2;height:80%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;padding:20px}
+    .hero h2{font-family:'Playfair Display',serif;font-size:52px;margin-bottom:20px}
+    .hero p{max-width:600px;font-size:18px;margin-bottom:30px}
+    .btn{background:#c89b3c;color:#000;padding:14px 30px;border:none;text-decoration:none;font-weight:600;border-radius:30px}
+    section{padding:80px 60px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+    .about img{width:100%;border-radius:20px}
+    .about h3{font-family:'Playfair Display',serif;font-size:36px;margin-bottom:20px}
+    .menu{background:#1f1f1f;color:#fff;text-align:center}
+    .menu h3{font-family:'Playfair Display',serif;font-size:40px;margin-bottom:40px}
+    .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px}
+    .menu-item{background:#2a2a2a;padding:25px;border-radius:20px}
+    .menu-item h4{margin-bottom:10px;color:#c89b3c}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+    .gallery img{width:100%;border-radius:20px}
+    .contact{text-align:center;background:#ede9df}
+    .contact h3{font-family:'Playfair Display',serif;font-size:36px;margin-bottom:20px}
+    footer{background:#1f1f1f;color:#aaa;text-align:center;padding:30px}
+    @media(max-width:768px){
+      .about{grid-template-columns:1fr}
+      .hero h2{font-size:38px}
+      nav{padding:20px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Himalayan Brew</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h2>From The Himalayas<br>To Bangalore</h2>
+      <p>A soulful café serving authentic Tibetan & Continental cuisine with mountain warmth.</p>
+      <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+  </header>
+
+  <section id="about" class="about">
+    <div>
+      <h3>Our Story</h3>
+      <p>Inspired by the calm of the Himalayas, Himalayan Brew brings together Tibetan flavors and Continental comfort food in the heart of Bangalore. Every dish is crafted with warmth, simplicity, and soul.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814" alt="Cafe interior">
+  </section>
+
+  <section id="menu" class="menu">
+    <h3>Signature Menu</h3>
+    <div class="menu-grid">
+      <div class="menu-item"><h4>Tibetan Momos</h4><p>Steamed & pan-fried with house sauces</p></div>
+      <div class="menu-item"><h4>Thukpa</h4><p>Traditional Himalayan noodle soup</p></div>
+      <div class="menu-item"><h4>Woodfire Pizza</h4><p>European-style thin crust</p></div>
+      <div class="menu-item"><h4>All Day Breakfast</h4><p>Continental classics with a twist</p></div>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" />
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" />
+    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1" />
+    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5" />
+  </section>
+
+  <section id="contact" class="contact">
+    <h3>Visit Us</h3>
+    <p>Bangalore • Open Daily 9 AM – 11 PM</p>
+    <p>📞 +91 XXXXX XXXXX</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Himalayan Brew Cafe | Crafted with mountain soul</p>
+  </footer>
+</body>
+</html>
